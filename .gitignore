@@ -1,0 +1,20 @@
+# Python
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.python-version
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# System
+.DS_Store
+Thumbs.db
