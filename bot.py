@@ -6,8 +6,9 @@ from handlers import start_router, registration_router, cancel_router, common_ro
 
 logging.basicConfig(level=logging.INFO)
 
-# Вставь сюда свой токен напрямую
+# Вставляем данные напрямую
 BOT_TOKEN = "8231697513:AAGH796mDnSWRljlyWy7J-fuim45Uls4LTk"
+ADMIN_ID = 5824318458
 
 
 async def main():

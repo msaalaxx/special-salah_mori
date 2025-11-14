@@ -5,3 +5,5 @@ class RegistrationForm(StatesGroup):
     email = State()
     event_date = State()
     participation_type = State()
+    contact_method = State()
+    contacts = State()
